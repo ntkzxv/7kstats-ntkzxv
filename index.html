@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>7K Stats Calculator By ntkzxv</title>
+    
+    <script src='https://cdn.jsdelivr.net/npm/tesseract.js@5/dist/tesseract.min.js'></script>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&family=Noto+Sans+Thai:wght@400;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+    <div class="game-container">
+
+        <h2>อัปโหลดรูป Stats</h2>
+        
+        <input type="file" id="imageUploader" accept="image/*">
+        <button id="readButton">อ่านค่า Stats</button>
+        
+        <hr>
+        
+        <h3>ค่า Stats ที่อ่านได้</h3>
+        
+        <div>
+            <label>พลังโจมตีกายภาพ</label>
+            <input type="text" id="atk">
+        </div>
+        <div>
+            <label>พลังป้องกัน</label>
+            <input type="text" id="def">
+        </div>
+        <div>
+            <label>HP</label>
+            <input type="text" id="hp">
+        </div>
+        <div>
+            <label>ความเร็วโจมตี</label>
+            <input type="text" id="speed">
+        </div>
+        <div>
+            <label>อัตราคริติคอล</label>
+            <input type="text" id="criRate">
+        </div>
+        <div>
+            <label>ความเสียหายคริติคอล</label>
+            <input type="text" id="criDmg">
+        </div>
+        <div>
+            <label>อัตราโจมตีจุดอ่อน</label>
+            <input type="text" id="weakness">
+        </div>
+        <div>
+            <label>อัตราบล็อก</label>
+            <input type="text" id="block">
+        </div>
+        <div>
+            <label>ลดความเสียหายที่ได้รับ</label>
+            <input type="text" id="dmgReduct">
+        </div>
+        <div>
+            <label>ผลเข้าเป้า</label>
+            <input type="text" id="hit">
+        </div>
+        <div>
+            <label>ต้านทานผล</label>
+            <input type="text" id="resistance">
+        </div>
+        
+        <p id="status">อันไหนอ่านค่าไม่ขึ้นให้ใส่ค่าเองได้เลยจร้ะ</p>        
+        <br>
+
+        <div class="content-area">
+            
+            <div id="calc-damage-page" class="tab-content active">
+                <h4>คำนวณดาเมจ</h4>
+                <button id="calfBtn">คำนวณดาเมจ</button>
+                <button id="resetBtn">รีเซ็ต</button>
+                
+                <p id="resultdmg"></p>
+                <p id="resultdmgcri"></p>
+                <p id="resultdmgweak"></p>
+                <p id="resultdmgcriweak"></p>
+            </div>
+
+            <div id="calc-update1-page" class="tab-content">
+                <h4>รออัปเดต</h4>
+                <p>อยากได้อะไรเพิ่มบอกได้นะจั๊บ...</p>
+            </div>
+
+            <div id="calc-update2-page" class="tab-content">
+                <h4>รออัปเดต</h4>
+                <p>อยากได้อะไรเพิ่มบอกได้นะจั๊บ...</p>
+            </div>
+
+            <div id="calc-update3-page" class="tab-content">
+                <h4>รออัปเดต</h4>
+                <p>อยากได้อะไรเพิ่มบอกได้นะจั๊บ...</p>
+            </div>            
+
+            <div id="guide-page" class="tab-content">
+                <h4>คู่มือ</h4>
+                <p>วิธีการใส่รูปให้เอารูปตัวอย่างตามภาพ</p>
+                <img src="example-guide-image.JPEG" alt="ตัวอย่างภาพ Stats">
+                <p>** ต้องเป้นภาษาไทยเท่านั้น</p>
+                <p>รออัปเดตภาษาเพิ่มภายหลังจั๊บ</p>
+                <br>
+                <p><em>สร้างมาเพื่อเทสว่าจะใส่เชตของแบบไหนดีตามสะดวกว่าจะใช้มั้ย ไม่ได้บังคับ!!</em></p>
+            </div>
+
+        </div>
+
+    </div> 
+
+    
+    <nav class="tab-nav">
+        <ul class="tab-list">
+            <li class="tab-item active">
+                <a href="#" data-tab-target="#calc-damage-page">คำนวณดาเมจ</a>
+            </li>
+            <li class="tab-item">
+                <a href="#" data-tab-target="#calc-update1-page">รออัปเดต</a>
+            </li>
+            <li class="tab-item">
+                <a href="#" data-tab-target="#calc-update2-page">รออัปเดต</a>
+            </li>
+            <li class="tab-item">
+                <a href="#" data-tab-target="#calc-update3-page">รออัปเดต</a>
+            </li>            
+            <li class="tab-item">
+                <a href="#" data-tab-target="#guide-page">คู่มือ</a>
+            </li>
+        </ul>
+    </nav>
+    
+    <script src="script.js" defer></script>
+</body>
+</html>

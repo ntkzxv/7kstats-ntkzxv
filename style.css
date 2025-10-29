@@ -1,0 +1,215 @@
+body {
+    font-family: 'Inter', 'Noto Sans Thai', system-ui, sans-serif;
+    background-color: #000000;
+    color: #e5e5e5;
+    margin: 0;
+    padding: 20px 20px 100px 20px; 
+}
+
+.game-container {
+    max-width: 600px;
+    margin: auto;
+    background-color: #141414;
+    border-radius: 8px;
+    padding: 20px 30px;
+}
+
+h2, h3 {
+    font-weight: 700;
+    color: #ffffff;
+    margin-top: 10px;
+}
+h2 {
+    border-bottom: 3px solid #E50914;
+    padding-bottom: 10px;
+}
+h4 {
+    color: #E50914;
+    margin-bottom: 10px;
+}
+
+
+input[type="text"] {
+    background-color: #333333;
+    border: 1px solid #555555;
+    border-radius: 4px;
+    color: #ffffff;
+    padding: 10px;
+    width: 150px;
+    font-family: 'Inter', sans-serif;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+label {
+    display: inline-block;
+    width: 180px;
+    font-weight: 400;
+    color: #aaaaaa;
+}
+
+button {
+    border: none;
+    border-radius: 4px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: opacity 0.2s ease;
+    margin-top: 10px;
+}
+
+button:hover {
+    opacity: 0.8;
+}
+
+#readButton {
+    background-color: #444444;
+    color: #ffffff;
+    padding: 8px 12px;
+    font-size: 14px;
+    display: block; 
+    margin-top: 10px; 
+}
+
+#calfBtn {
+    background-color: #E50914;
+    color: #ffffff;
+    padding: 12px 20px;
+    font-size: 16px;
+}
+
+#resetBtn {
+    background-color: #444444;
+    color: #ffffff;
+    padding: 12px 20px;
+    font-size: 16px;
+    margin-left: 10px;
+}
+
+input[type="file"] {
+    color: #999;
+    font-family: 'Inter', 'Noto Sans Thai', system-ui, sans-serif;
+    display: block; 
+}
+
+input[type="file"]::file-selector-button {
+    background-color: #444444;
+    color: #ffffff;
+    border: none;
+    border-radius: 4px;
+    padding: 8px 12px;
+    font-size: 14px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: opacity 0.2s ease;
+    margin-right: 10px;
+}
+
+input[type="file"]::file-selector-button:hover {
+    opacity: 0.8;
+}
+
+#status {
+    font-style: italic;
+    color: #888888;
+    font-size: 0.85em;
+}
+
+#resultdmg, #resultdmgcri, #resultdmgweak, #resultdmgcriweak {
+    padding: 5px 0;
+    margin: 10px 0;
+    font-size: 1.1em;
+    font-weight: 700;
+    color: #fff;
+}
+#resultEHP {
+    color: #28a745;
+    font-weight: bold;
+}
+
+
+hr {
+    border: none;
+    height: 1px;
+    background-color: #333333;
+}
+
+.tab-nav {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    
+    width: 100%;
+    overflow-x: auto;
+    
+    background-color: #141414;
+    border-top: 2px solid #333;
+    
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+}
+.tab-nav::-webkit-scrollbar {
+    display: none;
+}
+
+.tab-list {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    padding-left: 0;
+    margin: 0;
+    list-style: none;
+}
+
+.tab-item {
+    white-space: nowrap;
+}
+
+.tab-item a {
+    display: block;
+    padding: 14px 20px;
+    text-decoration: none;
+    color: #aaaaaa;
+    font-weight: 700;
+    border-top: 4px solid transparent; 
+    border-bottom: none;
+    transition: color 0.2s ease, border-color 0.2s ease;
+}
+
+.tab-item.active a {
+    color: #ffffff;
+    border-top-color: #E50914; 
+}
+
+.tab-item:not(.active) a:hover {
+    color: #ffffff;
+}
+
+.tab-content {
+    display: none;
+    padding-top: 15px;
+    border-top: 1px solid #333;
+    margin-top: 15px;
+}
+
+.tab-content.active {
+    display: block;
+}
+
+.tab-content img {
+    width: 100%;
+    max-width: 400px;
+    border-radius: 8px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+
+.tab-content strong {
+    color: #E50914;
+}
+
+.tab-content em {
+    font-style: italic;
+    color: #aaaaaa;
+    font-size: 0.9em;
+}
